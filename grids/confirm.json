@@ -1,0 +1,69 @@
+{
+ "name": "confirm",
+ "seed_base": 100000,
+ "episodes": 20,
+ "tasks": [
+  "tag",
+  "conveyor"
+ ],
+ "methods": [
+  "sync",
+  "naive",
+  "te",
+  "rtc",
+  "bid",
+  "fwd",
+  "expert"
+ ],
+ "delays": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  12
+ ],
+ "speeds": [
+  0.04,
+  0.1,
+  0.16
+ ],
+ "eps": [
+  0.01,
+  0.018,
+  0.025
+ ],
+ "turns": [
+  0.0,
+  3.0
+ ],
+ "policy_seeds": [
+  0,
+  1,
+  2
+ ],
+ "config": {
+  "s_min": 8
+ },
+ "method_config": {
+  "bid": {
+   "s_min": 8
+  },
+  "fwd": {
+   "s_min": 8
+  },
+  "naive": {
+   "s_min": 8
+  },
+  "rtc": {
+   "s_min": 8,
+   "rtc_beta": 1.0
+  },
+  "sync": {
+   "s_min": 8
+  },
+  "te": {
+   "te_k": 0.01
+  }
+ }
+}

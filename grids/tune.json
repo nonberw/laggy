@@ -1,0 +1,54 @@
+{
+ "name": "tune",
+ "seed_base": 800000,
+ "episodes": 20,
+ "tasks": [
+  "tag",
+  "conveyor"
+ ],
+ "methods": [
+  "sync:s_min=4",
+  "sync:s_min=8",
+  "sync:s_min=16",
+  "naive:s_min=4",
+  "naive:s_min=8",
+  "naive:s_min=16",
+  "fwd:s_min=4",
+  "fwd:s_min=8",
+  "fwd:s_min=16",
+  "bid:s_min=4",
+  "bid:s_min=8",
+  "bid:s_min=16",
+  "rtc:s_min=4,rtc_beta=1",
+  "rtc:s_min=4,rtc_beta=5",
+  "rtc:s_min=8,rtc_beta=1",
+  "rtc:s_min=8,rtc_beta=5",
+  "rtc:s_min=16,rtc_beta=1",
+  "rtc:s_min=16,rtc_beta=5",
+  "te:te_k=0.01",
+  "te:te_k=0.1",
+  "te:te_k=0.5"
+ ],
+ "delays": [
+  0,
+  4,
+  8,
+  12
+ ],
+ "speeds": [
+  0.08,
+  0.16
+ ],
+ "eps": [
+  0.018
+ ],
+ "turns": [
+  1.0
+ ],
+ "policy_seeds": [
+  0
+ ],
+ "config": {
+  "s_min": 8
+ }
+}

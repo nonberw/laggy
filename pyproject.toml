@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laggy"
+version = "0.0.1"
+description = "Which fix for robot inference latency actually works, and what makes latency hurt: a pre-registered head-to-head on moving targets"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "nonberw" }]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "mujoco>=3.2",
+  "torch>=2.2",
+  "armageddon @ git+https://github.com/nonberw/armageddon@v1.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "matplotlib>=3.8", "scipy>=1.11"]
+
+[tool.setuptools]
+packages = ["laggy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

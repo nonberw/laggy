@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+data/*.npz
+models/*.pt
+scratch/
+MUJOCO_LOG.TXT
+.pytest_cache/

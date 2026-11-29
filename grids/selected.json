@@ -1,0 +1,21 @@
+{
+  "bid": {
+    "s_min": 8
+  },
+  "fwd": {
+    "s_min": 8
+  },
+  "naive": {
+    "s_min": 8
+  },
+  "rtc": {
+    "s_min": 8,
+    "rtc_beta": 1.0
+  },
+  "sync": {
+    "s_min": 8
+  },
+  "te": {
+    "te_k": 0.01
+  }
+}

@@ -1,0 +1,4 @@
+{"name": "pilot2", "seed_base": 900000, "episodes": 20,
+ "tasks": ["tag", "conveyor"], "methods": ["sync", "naive", "te", "rtc", "bid", "fwd", "expert"],
+ "delays": [0, 4, 8, 12], "speeds": [0.08, 0.16], "eps": [0.010], "turns": [0.0, 1.0, 3.0],
+ "policy_seeds": [0], "config": {"s_min": 8}}
